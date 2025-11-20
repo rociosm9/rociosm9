@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi! I'm Rocio Santiago 👋
 
-<!--
-**rociosm9/rociosm9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm from Spain and I'm a future programmer currently studying **Cross-Platform Application Development**. I love mobile technology and turning complex ideas into robust, functional software.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Key Focus & Experience
+
+| Area | Technologies | Description |
+| :--- | :--- | :--- |
+| **Native Mobile** | **Kotlin (Android Studio)**, Jetpack | Building robust Android apps with a focus on clean, modern architecture. |
+| **Cross-Platform** | **Flutter**, Dart | Experience in rapid prototyping and multi-platform development. |
+| **Core Development** | **Java (Eclipse)** | Proficient in Java for backend logic and application development. |
+| **DevOps & Data** | **Linux, Bash, SQL, MongoDB** | Familiar with Linux environments, Bash scripting, and interacting with both relational (SQL) and NoSQL (MongoDB) databases. |
